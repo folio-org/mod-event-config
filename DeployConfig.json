@@ -81,7 +81,7 @@
       },
       {
         "name": "DB_PORT",
-        "value": null,
+        "value": "5432",
         "description": "Database port",
         "type": "DB",
         "essential": true
