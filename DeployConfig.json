@@ -102,7 +102,7 @@
       },
       {
         "name": "ENV",
-        "value": null,
+        "value": "folio",
         "description": "Environment",
         "type": "CONFIG",
         "essential": false
