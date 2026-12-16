@@ -101,6 +101,13 @@
         "essential": true
       },
       {
+        "name": "ENV",
+        "value": null,
+        "description": "Environment",
+        "type": "CONFIG",
+        "essential": false
+      },
+      {
         "name": "JAVA_OPTIONS",
         "value": "-XX:MaxRAMPercentage=66.0",
         "description": "Java options. Heap and metaspace sizes are defined in the java section above; use this variable for additional JVM flags",
